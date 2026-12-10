@@ -1,0 +1,69 @@
+PhD_Position_Tracker Daily Report — 2026-12-10 (UTC)
+============================================================
+Newly detected positions today : 27
+Total positions in master DB   : 27
+Tracked expired/closed entries : 0
+Failed/errored sources         : 5
+
+--- NEW POSITIONS ---
+1. Postdoctoral position in theoretical particle physics | Charles U., Prague (main) | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3239357
+2. Postdoc Position in Theoretical Particle Physics (ERC Project UPGREAT-LHC) | Tech. U., Dortmund (main) | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: 2026-12-20 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3239310
+3. PhD Studentship: Understanding the Largest Structures in the Universe | University of Lancashire | Area: Cosmological Simulations and Dark Matter; Observational Astronomy and Astrophysics; Cosmology and Large-Scale Structure | Score: 69 | Deadline: 2027-01-03 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3239308
+4. Postdoctoral Research Associate on CMS Experiment | TAMU, College Station | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: 2026-12-31 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3238719
+5. Post-Doctoral Associate in the Division of Science (Physics) | New York U., Abu Dhabi | Area: Cosmology and Large-Scale Structure | Score: 47 | Deadline: 2027-01-31 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3238189
+6. https://www.postgraduate.study.cam.ac.uk/courses/directory/pcaspdpay | European Astronomical Society | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 74 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.postgraduate.study.cam.ac.uk/courses/directory/pcaspdpay
+7. https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphpdphy | European Astronomical Society | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 74 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphpdphy
+8. https://www.postgraduate.study.cam.ac.uk/courses/directory/maampdmtp | European Astronomical Society | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 74 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.postgraduate.study.cam.ac.uk/courses/directory/maampdmtp
+9. https://www.kicc.cam.ac.uk/phd-applications/cosmology-at-cambridge/kavli-newnham-cecilia-payne-gaposchkin-postgraduate | European Astronomical Society | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.kicc.cam.ac.uk/phd-applications/cosmology-at-cambridge/kavli-newnham-cecilia-payne-gaposchkin-postgraduate
+10. https://www.astro.oma.be/en/information/jobs/ | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 62 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.astro.oma.be/en/information/jobs/
+11. https://apply.interfolio.com/19338 | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://apply.interfolio.com/19338
+12. https://apply.interfolio.com/193381 | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://apply.interfolio.com/193381
+13. https://www.ia.forth.gr/ | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 62 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.ia.forth.gr/
+14. https://www.chalmers.se/en/departments/physics-and-astronomy/research/aop/ | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.chalmers.se/en/departments/physics-and-astronomy/research/aop/
+15. https://www.chalmers.se/en/departments/physics-and-astronomy/ | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.chalmers.se/en/departments/physics-and-astronomy/
+16. https://www.chalmers.se/om-chalmers/arbeta-hos-oss/lediga-tjanster/?rmpage=job&rmjob=15198&rmlang=SE | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.chalmers.se/om-chalmers/arbeta-hos-oss/lediga-tjanster/?rmpage=job&rmjob=15198&rmlang=SE
+17. https://formingworlds.space | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://formingworlds.space
+18. https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8608/?utm_medium=jobshare&utm_source=External+Job+Share | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8608/?utm_medium=jobshare&utm_source=External+Job+Share
+19. https://www.exoplanets.dk/ | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.exoplanets.dk/
+20. https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8609/?utm_medium=jobshare&utm_source=External+Job+Share | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8609/?utm_medium=jobshare&utm_source=External+Job+Share
+21. https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/ | European Astronomical Society | Area: Observational Astronomy and Astrophysics; Theoretical and Computational Astrophysics | Score: 84 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/
+22. https://www.herts.ac.uk/research/centres/car/research-degrees-and-studentships | European Astronomical Society | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.herts.ac.uk/research/centres/car/research-degrees-and-studentships
+23. PDRFNU27 | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---466-33130
+24. Awards & Grants | Royal Astronomical Society Jobs | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: Not specified | Source: Royal Astronomical Society Jobs
+   URL: https://ras.ac.uk/awards-and-grants
+25. Activities | www.astronomische-gesellschaft.de | Area: Observational Astronomy and Astrophysics; Theoretical and Computational Astrophysics | Score: 59 | Deadline: Not specified | Source: Astronomische Gesellschaft Job Register
+   URL: https://www.astronomische-gesellschaft.de/en/activities
+26. PhD Positions in Astrophysics at IIST | Astronomical Society of India Jobs | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: Astronomical Society of India Jobs
+   URL: https://www.astron-soc.in/jobdetails/133
+27. Postdoctoral Fellow in Exoplanets and Planet Formation | NISER Bhubaneswar | Astronomical Society of India Jobs | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: Not specified | Source: Astronomical Society of India Jobs
+   URL: https://www.astron-soc.in/jobdetails/132
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/

@@ -1,0 +1,23 @@
+2026-12-10 00:44:20,603 [ERROR] AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+2026-12-10 00:44:21,176 [INFO] [INSPIRE-HEP Jobs] API returned 25 hits -> 5 matched positions.
+2026-12-10 00:44:22,309 [INFO] [European Astronomical Society] Collected 17 candidate positions.
+2026-12-10 00:44:22,604 [INFO] [AcademicJobsOnline] Collected 1 candidate positions.
+2026-12-10 00:44:28,887 [ERROR] CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+2026-12-10 00:44:29,762 [INFO] [MyScience Jobs] Collected 0 candidate positions.
+2026-12-10 00:44:30,068 [INFO] [EURAXESS] Collected 0 candidate positions.
+2026-12-10 00:44:36,269 [ERROR] FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+2026-12-10 00:44:42,414 [ERROR] FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+2026-12-10 00:44:42,940 [INFO] [Royal Astronomical Society Jobs] Collected 1 candidate positions.
+2026-12-10 00:44:45,073 [INFO] [Astronomische Gesellschaft Job Register] Collected 1 candidate positions.
+2026-12-10 00:44:45,953 [INFO] [Astronomical Society of India Jobs] Collected 2 candidate positions.
+2026-12-10 00:44:46,648 [INFO] [jobs.ac.uk] Collected 0 candidate positions.
+2026-12-10 00:44:46,952 [INFO] [Nature Careers] Collected 0 candidate positions.
+2026-12-10 00:44:47,562 [INFO] [Science Careers] Collected 0 candidate positions.
+2026-12-10 00:44:47,770 [INFO] [Times Higher Education Jobs] Collected 0 candidate positions.
+2026-12-10 00:44:53,962 [ERROR] Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
+2026-12-10 00:44:54,285 [INFO] [Academics] Collected 0 candidate positions.
+2026-12-10 00:44:54,285 [INFO] [MSCA Doctoral Networks] Treated as overview/programme portal (https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks); no direct job advertisements fabricated from overview page.
+2026-12-10 00:44:54,285 [INFO] [CORDIS] General/programme portal (https://cordis.europa.eu/); skipping synthetic job creation.
+2026-12-10 00:44:54,285 [INFO] [Marie Skłodowska-Curie Actions] Treated as overview/programme portal (https://marie-sklodowska-curie-actions.ec.europa.eu/); no direct job advertisements fabricated from overview page.
+2026-12-10 00:44:54,285 [INFO] [European Research Council] General/programme portal (https://erc.europa.eu/); skipping synthetic job creation.
+2026-12-10 00:44:54,319 [INFO] Done. New: 27 | Master: 27 | Expired: 0 | Report: Daily_Updates/2026-12-10.txt | Excel: Daily_Updates/2026-12-10.xlsx
