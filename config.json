@@ -1,0 +1,271 @@
+{
+  "project_name": "PhD_Position_Tracker",
+  "schedule": {
+    "daily_run_time_ist": "07:00",
+    "cron_utc": "30 1 * * *",
+    "timezone": "Asia/Kolkata",
+    "support_manual_dispatch": true
+  },
+  "paths": {
+    "data_dir": "data",
+    "master_csv": "data/all_positions.csv",
+    "new_positions_csv": "data/new_positions.csv",
+    "expired_positions_csv": "data/expired_positions.csv",
+    "history_dir": "data/history",
+    "daily_updates_dir": "Daily_Updates",
+    "research_areas_dir": "Research_Areas",
+    "logs_dir": "logs"
+  },
+  "information_fields": [
+    "Position_Title",
+    "Institution",
+    "Research_Area",
+    "Research_Description",
+    "Funding_Status/Salary",
+    "Application_Deadline",
+    "Advertisement_Date",
+    "Starting_Date",
+    "Application_URL",
+    "Source_Website",
+    "Date_First_Detected",
+    "Position_Status",
+    "Relevance_Score"
+  ],
+  "missing_value_placeholder": "Not specified",
+  "position_status_options": [
+    "Open",
+    "Closed",
+    "Expired",
+    "Unknown"
+  ],
+  "target_role_keywords": [
+    "phd",
+    "doctoral",
+    "doctoral researcher",
+    "doctoral student",
+    "phd candidate",
+    "research assistant",
+    "project assistant",
+    "research associate",
+    "junior research fellow",
+    "jrf",
+    "research scientist",
+    "postdoctoral",
+    "postdoc",
+    "fellow",
+    "research fellow"
+  ],
+  "excluded_role_keywords": [
+    "professor",
+    "associate professor",
+    "assistant professor",
+    "faculty",
+    "dean",
+    "chair",
+    "administrative",
+    "administrator",
+    "accountant",
+    "human resources",
+    "secretary",
+    "librarian",
+    "civil engineer",
+    "mechanical engineer",
+    "electrical engineer",
+    "software engineer"
+  ],
+  "research_categories": [
+    "Galactic Dynamics and Galaxy Evolution",
+    "Cosmological Simulations and Dark Matter",
+    "Observational Astronomy and Astrophysics",
+    "Cosmology and Large-Scale Structure",
+    "Theoretical and Computational Astrophysics"
+  ],
+  "relevance_scoring": {
+    "min_score": 0,
+    "max_score": 100,
+    "scoring_inputs": [
+      "Position_Title",
+      "Research_Description"
+    ],
+    "uses_eligibility_criteria": false
+  },
+  "tracking_settings": {
+    "retain_expired_in_master": true,
+    "deduplicate_by_fields": [
+      "Application_URL",
+      "Position_Title",
+      "Institution"
+    ],
+    "request_timeout_seconds": 25,
+    "max_retries": 3,
+    "retry_backoff_seconds": 2,
+    "deadline_yellow_days": 14
+  },
+  "sources": {
+    "A_international_astronomy_and_academic_job_portals": [
+      {
+        "id": "A-01",
+        "name": "AAS Job Register",
+        "url": "https://jobregister.aas.org/",
+        "source_type": "dedicated_job_portal",
+        "collector": "aas"
+      },
+      {
+        "id": "A-02",
+        "name": "INSPIRE-HEP Jobs",
+        "url": "https://inspirehep.net/jobs?sort=mostrecent&size=25&page=1&status=open&q=",
+        "source_type": "dedicated_job_portal",
+        "collector": "inspire"
+      },
+      {
+        "id": "A-03",
+        "name": "European Astronomical Society",
+        "url": "https://eas.unige.ch/jobs.jsp",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-04",
+        "name": "AcademicJobsOnline",
+        "url": "https://academicjobsonline.org/",
+        "source_type": "dedicated_job_portal",
+        "collector": "academic_jobs"
+      },
+      {
+        "id": "A-05",
+        "name": "CosmoCoffee Jobs",
+        "url": "https://cosmocoffee.info/viewforum.php?f=8",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-06",
+        "name": "MyScience Jobs",
+        "url": "https://www.myscience.org/jobs?ctrl=1&d%5B%5D=Astronomy-Space%2BScience&r=&t=Junior+Researcher&p=&q=",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-07",
+        "name": "EURAXESS",
+        "url": "https://euraxess.ec.europa.eu/jobs/search",
+        "source_type": "dedicated_job_portal",
+        "collector": "euraxess"
+      },
+      {
+        "id": "A-08",
+        "name": "FindAPhD – Astrophysics",
+        "url": "https://www.findaphd.com/phds/astrophysics/",
+        "source_type": "dedicated_job_portal",
+        "collector": "findaphd"
+      },
+      {
+        "id": "A-09",
+        "name": "FindAPhD – Astronomy",
+        "url": "https://www.findaphd.com/phds/astronomy/",
+        "source_type": "dedicated_job_portal",
+        "collector": "findaphd"
+      },
+      {
+        "id": "A-10",
+        "name": "Royal Astronomical Society Jobs",
+        "url": "https://ras.ac.uk/membership/RAS-job-list",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-11",
+        "name": "Astronomische Gesellschaft Job Register",
+        "url": "https://www.astronomische-gesellschaft.de/en/activities/jobregister",
+        "source_type": "dedicated_job_portal",
+        "collector": "german_institutes"
+      },
+      {
+        "id": "A-12",
+        "name": "Astronomical Society of India Jobs",
+        "url": "https://www.astron-soc.in/list-of-jobs",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-13",
+        "name": "jobs.ac.uk",
+        "url": "https://www.jobs.ac.uk/",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-14",
+        "name": "Nature Careers",
+        "url": "https://www.nature.com/naturecareers",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-15",
+        "name": "Science Careers",
+        "url": "https://jobs.sciencecareers.org/",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-16",
+        "name": "Times Higher Education Jobs",
+        "url": "https://www.timeshighereducation.com/unijobs/",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-17",
+        "name": "Academic Positions",
+        "url": "https://academicpositions.com/",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "A-18",
+        "name": "Academics",
+        "url": "https://www.academics.com/",
+        "source_type": "dedicated_job_portal",
+        "collector": "other_sources"
+      }
+    ],
+    "B_european_research_programmes": [
+      {
+        "id": "B-01",
+        "name": "MSCA Doctoral Networks",
+        "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+        "source_type": "programme_overview_page",
+        "collector": "euraxess"
+      },
+      {
+        "id": "B-02",
+        "name": "CORDIS",
+        "url": "https://cordis.europa.eu/",
+        "source_type": "general_research_portal",
+        "collector": "other_sources"
+      },
+      {
+        "id": "B-03",
+        "name": "Marie Skłodowska-Curie Actions",
+        "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/",
+        "source_type": "programme_overview_page",
+        "collector": "euraxess"
+      },
+      {
+        "id": "B-04",
+        "name": "European Research Council",
+        "url": "https://erc.europa.eu/",
+        "source_type": "funding_agency_portal",
+        "collector": "other_sources"
+      }
+    ],
+    "C_germany": [],
+    "D_netherlands_switzerland_belgium_and_scandinavia": [],
+    "E_united_kingdom": [],
+    "F_united_states_and_canada": [],
+    "G_india": [],
+    "H_australia": [],
+    "I_international_observatories_and_research_institutes": []
+  }
+}
