@@ -1,0 +1,25 @@
+PhD_Position_Tracker Daily Report — 2026-12-12 (UTC)
+============================================================
+Newly detected positions today : 5
+Total positions in master DB   : 35
+Tracked expired/closed entries : 7
+Failed/errored sources         : 5
+
+--- NEW POSITIONS ---
+1. Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW) | IFT, Madrid | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3241202
+2. PhD positions - theory and observations | Charles U. | Area: Observational Astronomy and Astrophysics; Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3241199
+3. Postdoctoral Position in Experimental High Energy Physics of LHCb | Peking U., Beijing | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3240801
+4. Postdoctoral Fellow in AI Agents for Neutrino Mass Ordering at JUNO | Beijing, Inst. High Energy Phys. | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: 2027-01-07 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3240799
+5. POSTDOC26 | academicjobsonline.org | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---6405-33249
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
