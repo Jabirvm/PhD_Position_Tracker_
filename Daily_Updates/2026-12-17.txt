@@ -1,0 +1,27 @@
+PhD_Position_Tracker Daily Report — 2026-12-17 (UTC)
+============================================================
+Newly detected positions today : 6
+Total positions in master DB   : 51
+Tracked expired/closed entries : 22
+Failed/errored sources         : 5
+
+--- NEW POSITIONS ---
+1. Physics, Astronomy, and Optics Research Experience for Undergraduates (REU) Program | U. Rochester | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: 2027-01-29 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3243459
+2. Postdoctoral positions in particle physics phenomenology | U. Sao Paulo (main) | Area: Cosmological Simulations and Dark Matter | Score: 57 | Deadline: 2027-01-17 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3243398
+3. Expression of Interest – ET-STAR - Postdoctoral Position in Gravitational Wave Theory and Phenomenology | U. Pisa (main) | Area: Observational Astronomy and Astrophysics; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2026-12-21 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3242720
+4. PD_MIAI_MLQGC | academicjobsonline.org | Area: Cosmology and Large-Scale Structure | Score: 47 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---3088-33159
+5. POSTDOCOBSERV | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 72 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---826-32643
+6. Postdoctoral position in Bayesian experimental design for self-driving MRI | EURAXESS Partner | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 34 | Deadline: Not specified | Source: EURAXESS
+   URL: https://euraxess.ec.europa.eu/jobs/488191
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
