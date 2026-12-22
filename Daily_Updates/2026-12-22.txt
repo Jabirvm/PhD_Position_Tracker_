@@ -1,0 +1,35 @@
+PhD_Position_Tracker Daily Report — 2026-12-22 (UTC)
+============================================================
+Newly detected positions today : 10
+Total positions in master DB   : 67
+Tracked expired/closed entries : 36
+Failed/errored sources         : 5
+
+--- NEW POSITIONS ---
+1. PhD Research Opportunities in Theoretical High-Energy Nuclear Physics | Aliah U. | Area: Theoretical and Computational Astrophysics | Score: 45 | Deadline: 2026-12-24 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246059
+2. Joint TDLI–Sorbonne University Postdoctoral Fellowship in Particle Physics, Astroparticle Physics, Gravitation and Cosmology | Tsung-Dao Lee Inst., Shanghai | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246017
+3. 2027 Panofsky Fellowship | Stanford U. | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: 2027-01-20 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246015
+4. PhD opportunities in gravitational waves: ”la Caixa” INPhINIT Fellowships | Barcelona, IFAE | Area: Observational Astronomy and Astrophysics; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-10 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246013
+5. PhD position in cosmology | U. Geneva | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246012
+6. Theoretical Particle Physics - Flavour Physics | Boskovic Inst., Zagreb | Area: Cosmology and Large-Scale Structure | Score: 62 | Deadline: 2027-01-17 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246009
+7. Postdoctoral Research Fellow in Cosmology | Oslo U. | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3245994
+8. Postdoctoral research position in phenomenology | Beijing U. of Tech. | Area: Cosmological Simulations and Dark Matter; Cosmology and Large-Scale Structure | Score: 84 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3245989
+9. Research Fellow in Dark Energy Cosmology | U. Coll. London | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: 2027-01-11 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3245564
+10. https://www.tcd.ie/physics/research/groups/exoplanet-atmospheres/postdoc-position/ | European Astronomical Society | Area: Observational Astronomy and Astrophysics | Score: 57 | Deadline: Not specified | Source: European Astronomical Society
+   URL: https://www.tcd.ie/physics/research/groups/exoplanet-atmospheres/postdoc-position/
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
