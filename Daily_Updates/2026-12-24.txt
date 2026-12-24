@@ -1,0 +1,27 @@
+PhD_Position_Tracker Daily Report — 2026-12-24 (UTC)
+============================================================
+Newly detected positions today : 5
+Total positions in master DB   : 81
+Tracked expired/closed entries : 47
+Failed/errored sources         : 7
+
+--- NEW POSITIONS ---
+1. Three PhD Positions in Theoretical Physics | Uppsala U. (main) | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: 2027-02-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3247476
+2. Theoretical Particle Physics | U. Wurzburg (main) | Area: Theoretical and Computational Astrophysics | Score: 47 | Deadline: 2027-01-10 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3247470
+3. Postdoctoral Research Fellow in Cosmology | Inst. Theor. Astrophys., Oslo | Area: Cosmological Simulations and Dark Matter; Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-15 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3247434
+4. Postdoctoral Position in Cosmology: The Dark Sector Beyond ΛCDM | Ariel U. | Area: Cosmological Simulations and Dark Matter; Cosmology and Large-Scale Structure | Score: 69 | Deadline: 2027-03-31 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3247433
+5. 2027-1 Recruitment Announcement for Senior Researcher Positions | IBS, Daejeon, CTPU | Area: Cosmology and Large-Scale Structure | Score: 47 | Deadline: 2027-01-18 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3246591
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- European Astronomical Society (https://eas.unige.ch/jobs.jsp): Failed fetching https://eas.unige.ch/jobs.jsp after 3 attempts: 503 Server Error: Service Unavailable for url: https://eas.unige.ch/jobs.jsp
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- MyScience Jobs (https://www.myscience.org/jobs?ctrl=1&d%5B%5D=Astronomy-Space%2BScience&r=&t=Junior+Researcher&p=&q=): Failed fetching https://www.myscience.org/jobs?ctrl=1&d%5B%5D=Astronomy-Space%2BScience&r=&t=Junior+Researcher&p=&q= after 3 attempts: 500 Server Error: Internal Server Error for url: https://www.myscience.org/jobs?ctrl=1&d%5B%5D=Astronomy-Space%2BScience&r=&t=Junior+Researcher&p=&q=
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
