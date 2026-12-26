@@ -1,0 +1,18 @@
+PhD_Position_Tracker Daily Report — 2026-12-26 (UTC)
+============================================================
+Newly detected positions today : 1
+Total positions in master DB   : 82
+Tracked expired/closed entries : 48
+Failed/errored sources         : 6
+
+--- NEW POSITIONS ---
+1. (M/F) Postdoctoral position in high-contrast imaging and exoplanet characterization | EURAXESS Partner | Area: Observational Astronomy and Astrophysics | Score: 72 | Deadline: Not specified | Source: EURAXESS
+   URL: https://euraxess.ec.europa.eu/jobs/490452
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- European Astronomical Society (https://eas.unige.ch/jobs.jsp): Failed fetching https://eas.unige.ch/jobs.jsp after 3 attempts: 503 Server Error: Service Unavailable for url: https://eas.unige.ch/jobs.jsp
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
