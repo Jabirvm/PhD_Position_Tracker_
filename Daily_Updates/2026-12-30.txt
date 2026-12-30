@@ -1,0 +1,36 @@
+PhD_Position_Tracker Daily Report — 2026-12-30 (UTC)
+============================================================
+Newly detected positions today : 10
+Total positions in master DB   : 95
+Tracked expired/closed entries : 54
+Failed/errored sources         : 6
+
+--- NEW POSITIONS ---
+1. Postdoctoral Positions in Neutrino Astrophysics, Particle Cosmology and New Physics | Zhongshan U., Zhuhai | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-02-21 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3248230
+2. Postdoctoral positions in particle physics and cosmology | Tsung-Dao Lee Inst., Shanghai | Area: Cosmology and Large-Scale Structure; Theoretical and Computational Astrophysics | Score: 84 | Deadline: 2027-01-11 | Source: INSPIRE-HEP Jobs
+   URL: https://inspirehep.net/jobs/3248227
+3. POSTDOCCOSMO | academicjobsonline.org | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---6410-33358
+4. POSTDOC2027 | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---5414-33303
+5. GRAVNET_ERC_PD2027 | academicjobsonline.org | Area: Cosmology and Large-Scale Structure | Score: 47 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---6400-33210
+6. IFAE202647_THEORY_SO_2POSTDOC | academicjobsonline.org | Area: Cosmology and Large-Scale Structure | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---6400-33198
+7. POSTDOCFELL | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 72 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---826-32506
+8. POSTDOCTORALRESEARCHASSOCIATE | academicjobsonline.org | Area: Cosmological Simulations and Dark Matter | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---813-33179
+9. POSTDOC1 | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---5272-32306
+10. POSTDOC1 | academicjobsonline.org | Area: Theoretical and Computational Astrophysics | Score: 57 | Deadline: Not specified | Source: AcademicJobsOnline
+   URL: https://academicjobsonline.org/ajo?joblst---1359-33383
+
+--- SOURCE ERRORS / NOTES ---
+- AAS Job Register (https://jobregister.aas.org/): Failed fetching https://jobregister.aas.org/ after 3 attempts: 403 Client Error: Forbidden for url: https://aas.org/jobregister/
+- European Astronomical Society (https://eas.unige.ch/jobs.jsp): Failed fetching https://eas.unige.ch/jobs.jsp after 3 attempts: 503 Server Error: Service Unavailable for url: https://eas.unige.ch/jobs.jsp
+- CosmoCoffee Jobs (https://cosmocoffee.info/viewforum.php?f=8): Failed fetching https://cosmocoffee.info/viewforum.php?f=8 after 3 attempts: 403 Client Error: Forbidden for url: https://cosmocoffee.info/viewforum.php?f=8
+- FindAPhD – Astrophysics (https://www.findaphd.com/phds/astrophysics/): Failed fetching https://www.findaphd.com/phds/astrophysics/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astrophysics/
+- FindAPhD – Astronomy (https://www.findaphd.com/phds/astronomy/): Failed fetching https://www.findaphd.com/phds/astronomy/ after 3 attempts: 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/astronomy/
+- Academic Positions (https://academicpositions.com/): Failed fetching https://academicpositions.com/ after 3 attempts: 403 Client Error: Forbidden for url: https://academicpositions.com/
