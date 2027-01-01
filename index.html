@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhD Position Tracker</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+:root{color-scheme:light dark;--bg:#f3f5fa;--card:#fff;--ink:#141a33;--mute:#5a6280;--line:#d8ddec;--link:#2f45b5;--red:#c0392b;--amber:#a86b00;--green:#18794e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1124;--card:#171d38;--ink:#e8ebf7;--mute:#9aa2c4;--line:#2b3358;--link:#a9b8ff;--red:#ff8a7a;--amber:#f2bc55;--green:#6fd6a4}}
+body{margin:0 auto;max-width:860px;padding:20px 16px;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+h1{margin:0;font:600 1.9rem Georgia,serif}
+p{color:var(--mute);margin:4px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+input[type=search]{flex:1;min-width:200px}
+article{background:var(--card);border-left:5px solid var(--line);border-bottom:1px solid var(--line);padding:12px 14px;margin-bottom:8px;overflow-wrap:anywhere}
+article.red{border-left-color:var(--red)}article.amber{border-left-color:var(--amber)}article.green{border-left-color:var(--green)}
+h2{font-size:1.05rem;margin:0}a{color:var(--link)}
+.red b{color:var(--red)}.amber b{color:var(--amber)}.green b{color:var(--green)}
+</style>
+</head>
+<body>
+<h1>PhD Position Tracker</h1>
+<p id="status">Loading the latest report…</p>
+<div class="bar">
+  <input type="search" id="q" placeholder="Search title, institution, area" aria-label="Search">
+  <select id="sheet" aria-label="List"><option>All Positions</option><option>New Positions</option></select>
+  <select id="sort" aria-label="Sort"><option value="deadline">Nearest deadline</option><option value="score">Most relevant</option></select>
+  <label><input type="checkbox" id="phd"> PhD only</label>
+  <label><input type="checkbox" id="old"> Show expired</label>
+</div>
+<main id="list"></main>
+<script>
+const REPO = "Jabirvm/PhD_Position_Tracker_";
+const $ = id => document.getElementById(id);
+const sheets = {};
+
+function el(tag, text, parent) {
+  const e = document.createElement(tag);
+  e.textContent = text;
+  parent.append(e);
+  return e;
+}
+const plain = s => new DOMParser().parseFromString(String(s || ""), "text/html").body.textContent;
+
+function daysLeft(d) {
+  const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d);
+  if (!m) return null;
+  const now = new Date();
+  return (Date.UTC(m[1], m[2] - 1, m[3]) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5;
+}
+
+function render() {
+  const q = $("q").value.toLowerCase();
+  const rows = (sheets[$("sheet").value] || []).map(r => ({ ...r, left: daysLeft(r.Application_Deadline) }))
+    .filter(r => ($("old").checked || r.left === null || r.left >= 0)
+      && (!$("phd").checked || /phd|ph\.d|doctoral (student|position|candidate)/i.test(r.Position_Title))
+      && [r.Position_Title, r.Institution, r.Research_Area].join(" ").toLowerCase().includes(q))
+    .sort((a, b) => $("sort").value === "score"
+      ? b.Relevance_Score - a.Relevance_Score
+      : (a.left ?? 1e9) - (b.left ?? 1e9));
+
+  $("list").textContent = "";
+  if (!rows.length) el("p", "No positions match. Try clearing the search or filters.", $("list"));
+  for (const r of rows) {
+    const card = el("article", "", $("list"));
+    const n = r.left;
+    card.className = n === null ? "" : n < 0 ? "red" : n <= 14 ? "amber" : "green";
+    const h = el("h2", "", card);
+    if (/^https?:\/\//i.test(r.Application_URL)) {
+      const a = el("a", plain(r.Position_Title), h);
+      a.href = r.Application_URL; a.target = "_blank"; a.rel = "noopener";
+    } else h.textContent = plain(r.Position_Title);
+    el("p", plain(r.Institution), card);
+    el("p", plain(r.Research_Area), card);
+    el("b", n === null ? "Deadline not specified"
+      : "Deadline " + r.Application_Deadline + (n < 0 ? " (passed)" : n === 0 ? " (today)" : ` (${n} days left)`), card);
+  }
+}
+
+async function load() {
+  try {
+    const res = await fetch(`https://api.github.com/repos/${REPO}/contents/Daily_Updates`);
+    if (!res.ok) throw new Error("GitHub returned " + res.status);
+    const file = (await res.json()).filter(f => /^\d{4}-\d\d-\d\d\.xlsx$/.test(f.name))
+      .sort((a, b) => a.name.localeCompare(b.name)).pop();
+    const got = await fetch(file.download_url);
+    if (!got.ok) throw new Error("Download returned " + got.status);
+    const book = XLSX.read(await got.arrayBuffer());
+    for (const name of book.SheetNames) sheets[name] = XLSX.utils.sheet_to_json(book.Sheets[name], { defval: "" });
+    $("status").textContent = "Report dated " + file.name.replace(".xlsx", "");
+    render();
+  } catch (e) {
+    $("status").textContent = "Couldn't load the report (" + e.message + "). Wait a few minutes and reload.";
+  }
+}
+for (const id of ["q", "sheet", "sort", "phd", "old"]) $(id).addEventListener("input", render);
+load();
+</script>
+</body>
+</html>
